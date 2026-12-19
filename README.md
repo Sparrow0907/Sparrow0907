@@ -51,7 +51,7 @@
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/status-active-brightgreen?style=flat-square" />
       </p>
-      <a href="https://github.com/Sparrow0907/ВАШ-РЕПО-1">→ View repository</a>
+      <a href="https://github.com/Sparrow0907/visit_bot">→ View repository</a>
     </td>
     <td width="300" valign="top">
       <h3>🌐 Web Dashboard</h3>
