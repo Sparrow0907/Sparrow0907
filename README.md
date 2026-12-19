@@ -73,3 +73,6 @@
     </td>
   </tr>
 </table>
+
+---
+<div align="center"> <img width="480" src="assets/mask.gif" /> </div>
